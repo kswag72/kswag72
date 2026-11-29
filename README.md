@@ -1,12 +1,20 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0%3A161821%2C50%3A2E3244%2C100%3A84A0C6&height=150&section=header" alt="header" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0%3A0D1117%2C50%3A2E3244%2C100%3A84A0C6&height=150&section=header" />
+    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0%3AFFFFFF%2C50%3ACCDCEF%2C100%3A84A0C6&height=150&section=header" />
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0%3A0D1117%2C50%3A2E3244%2C100%3A84A0C6&height=150&section=header" alt="header" />
+  </picture>
 </div>
 
 <div align="center">
 
 # ❄️ Orgcatnut
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=800&color=89B8C2&center=true&vCenter=true&width=600&height=55&lines=Hi%2C+I'm+Orgcatnut+%E2%9D%84%EF%B8%8F;Embedded+Software+%26+Vibe+Coding+%E2%9C%A8;C+%C2%B7+Rust+%C2%B7+JS%2FTS+%F0%9F%9B%A0%EF%B8%8F;Welcome+to+my+profile+%F0%9F%90%BE" alt="Typing SVG" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=900&color=89B8C2&center=true&vCenter=true&width=600&height=55&lines=Embedded+Software+%26+Firmware;Vibe+Coding+%C3%97+FPGA;C+%C2%B7+C%2B%2B+%C2%B7+Rust+%C2%B7+Python+%C2%B7+TS;Welcome+to+my+profile+%F0%9F%90%BE" />
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=900&color=3D5A80&center=true&vCenter=true&width=600&height=55&lines=Embedded+Software+%26+Firmware;Vibe+Coding+%C3%97+FPGA;C+%C2%B7+C%2B%2B+%C2%B7+Rust+%C2%B7+Python+%C2%B7+TS;Welcome+to+my+profile+%F0%9F%90%BE" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=900&color=89B8C2&center=true&vCenter=true&width=600&height=55&lines=Embedded+Software+%26+Firmware;Vibe+Coding+%C3%97+FPGA;C+%C2%B7+C%2B%2B+%C2%B7+Rust+%C2%B7+Python+%C2%B7+TS;Welcome+to+my+profile+%F0%9F%90%BE" alt="Typing SVG" />
+</picture>
 
 <br />
 
@@ -23,27 +31,55 @@
 ## 🧊 About Me
 
 - ⚡ 开发方向：**Vibe Coding** · **嵌入式软件**
-- 🛠️ 常用技术栈：`C` · `Rust` · `JavaScript` · `TypeScript`
+- 🛠️ 常用技术栈：`C` · `C++` · `Rust` · `Python` · `TypeScript`
 - 🧭 专注于底层固件与现代开发体验的结合，折腾有趣的工具与项目
 - 📫 联系邮箱：[azusawaga72@gmail.com](mailto:azusawaga72@gmail.com)
 
+## 🛠️ Tech Stack
+
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=c,rust,js,ts&theme=dark" alt="Tech Stack" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c%2Ccpp%2Crust%2Cpython%2Cts%2Cjs%2Clinux%2Cgit&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=c%2Ccpp%2Crust%2Cpython%2Cts%2Cjs%2Clinux%2Cgit&theme=light" />
+    <img src="https://skillicons.dev/icons?i=c%2Ccpp%2Crust%2Cpython%2Cts%2Cjs%2Clinux%2Cgit&theme=dark" alt="Tech Stack" />
+  </picture>
 </div>
+
+## 📦 Featured Projects
+
+| 项目 | 简介 | 技术栈 |
+| :--- | :--- | :--- |
+| **[DG-LAB-Wave-Editer](https://github.com/kswag72/DG-LAB-Wave-Editer)** | DG-Lab Coyote 波形可视化编辑工具 —— 手绘、函数生成、素材拼接、JSON5 导入导出 | `Python` |
+| **[astrbot2github](https://github.com/kswag72/astrbot2github)** 🔀 | 基于 Deno 的 GitHub 加速访问服务，为 AstrBot 提供 | `TypeScript` |
+| **OpenShock 生态** 🔀 | [Firmware](https://github.com/kswag72/Firmware) · [Frontend](https://github.com/kswag72/Frontend) · [SDK.Python](https://github.com/kswag72/SDK.Python) | `C++` `TS` `Python` |
+
+<sub>🔀 为 fork 仓库，上游分别是 OpenShock 与 lxfight。</sub>
 
 ## 📊 GitHub Stats
 
 <div align="center">
 
-<img src="https://github-stats-extended.vercel.app/api?username=kswag72&show_icons=true&include_all_commits=true&bg_color=161821&title_color=84a0c6&text_color=c6c8d1&icon_color=89b8c2&border_color=2e3244" width="420" />
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=kswag72&layout=compact&bg_color=161821&title_color=84a0c6&text_color=c6c8d1&icon_color=89b8c2&border_color=2e3244" width="330" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=kswag72&show_icons=true&include_all_commits=true&bg_color=00000000&border_color=2E3244&title_color=84A0C6&text_color=C6C8D1&icon_color=89B8C2&ring_color=2E3244" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=kswag72&show_icons=true&include_all_commits=true&bg_color=00000000&border_color=D7DEEA&title_color=3D5A80&text_color=2B2F3F&icon_color=4A7FA8&ring_color=D7DEEA" />
+  <img height="150" src="https://github-stats-extended.vercel.app/api?username=kswag72&show_icons=true&include_all_commits=true&bg_color=00000000&border_color=2E3244&title_color=84A0C6&text_color=C6C8D1&icon_color=89B8C2&ring_color=2E3244" alt="GitHub Stats" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=kswag72&layout=compact&bg_color=00000000&border_color=2E3244&title_color=84A0C6&text_color=C6C8D1" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=kswag72&layout=compact&bg_color=00000000&border_color=D7DEEA&title_color=3D5A80&text_color=2B2F3F" />
+  <img height="150" src="https://github-stats-extended.vercel.app/api/top-langs/?username=kswag72&layout=compact&bg_color=00000000&border_color=2E3244&title_color=84A0C6&text_color=C6C8D1" alt="Top Languages" />
+</picture>
 
 </div>
 
 ## 🔥 Current Streak
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=kswag72&theme=iceberg&hide_border=true" alt="GitHub Streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=kswag72&background=00000000&border=2E3244&stroke=2E3244&ring=84A0C6&fire=89B8C2&currStreakNum=84A0C6&sideNums=C6C8D1&currStreakLabel=89B8C2&sideLabels=C6C8D1&dates=6B7089" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=kswag72&background=00000000&border=D7DEEA&stroke=D7DEEA&ring=3D5A80&fire=4A7FA8&currStreakNum=3D5A80&sideNums=2B2F3F&currStreakLabel=4A7FA8&sideLabels=2B2F3F&dates=6B7280" />
+    <img src="https://streak-stats.demolab.com/?user=kswag72&background=00000000&border=2E3244&stroke=2E3244&ring=84A0C6&fire=89B8C2&currStreakNum=84A0C6&sideNums=C6C8D1&currStreakLabel=89B8C2&sideLabels=C6C8D1&dates=6B7089" alt="GitHub Streak" />
+  </picture>
 </div>
 
 ## 🐍 Snake Contributions
@@ -59,5 +95,9 @@
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0%3A161821%2C50%3A2E3244%2C100%3A84A0C6&height=80&section=footer" alt="footer" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0%3A84A0C6%2C50%3A2E3244%2C100%3A0D1117&height=80&section=footer" />
+    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0%3A84A0C6%2C50%3ACCDCEF%2C100%3AFFFFFF&height=80&section=footer" />
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0%3A84A0C6%2C50%3A2E3244%2C100%3A0D1117&height=80&section=footer" alt="footer" />
+  </picture>
 </div>
