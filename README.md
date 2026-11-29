@@ -8,7 +8,7 @@
 
 <div align="center">
 
-# ❄️ Orgcatnut
+# 🍊 Orgcatnut
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=900&color=89B8C2&center=true&vCenter=true&width=600&height=55&lines=Embedded+Software+%26+Firmware;Vibe+Coding+%C3%97+FPGA;C+%C2%B7+C%2B%2B+%C2%B7+Rust+%C2%B7+Python+%C2%B7+TS;Welcome+to+my+profile+%F0%9F%90%BE" />
@@ -28,7 +28,7 @@
 
 </div>
 
-## 🧊 About Me
+## 🐱 About Me
 
 - ⚡ 开发方向：**Vibe Coding** · **嵌入式软件**
 - 🛠️ 常用技术栈：`C` · `C++` · `Rust` · `Python` · `TypeScript`
@@ -44,16 +44,6 @@
     <img src="https://skillicons.dev/icons?i=c%2Ccpp%2Crust%2Cpython%2Cts%2Cjs%2Clinux%2Cgit&theme=dark" alt="Tech Stack" />
   </picture>
 </div>
-
-## 📦 Featured Projects
-
-| 项目 | 简介 | 技术栈 |
-| :--- | :--- | :--- |
-| **[DG-LAB-Wave-Editer](https://github.com/kswag72/DG-LAB-Wave-Editer)** | DG-Lab Coyote 波形可视化编辑工具 —— 手绘、函数生成、素材拼接、JSON5 导入导出 | `Python` |
-| **[astrbot2github](https://github.com/kswag72/astrbot2github)** 🔀 | 基于 Deno 的 GitHub 加速访问服务，为 AstrBot 提供 | `TypeScript` |
-| **OpenShock 生态** 🔀 | [Firmware](https://github.com/kswag72/Firmware) · [Frontend](https://github.com/kswag72/Frontend) · [SDK.Python](https://github.com/kswag72/SDK.Python) | `C++` `TS` `Python` |
-
-<sub>🔀 为 fork 仓库，上游分别是 OpenShock 与 lxfight。</sub>
 
 ## 📊 GitHub Stats
 
@@ -93,6 +83,19 @@
 </picture>
 
 </div>
+
+<details>
+<summary>🐱 点开有猫</summary>
+
+<br />
+
+```text
+     /\_/\
+    ( o.o )   🍊 喵。
+     > ^ <
+```
+
+</details>
 
 <div align="center">
   <picture>
