@@ -31,7 +31,7 @@
 ## 🐱 About Me
 
 - ⚡ 开发方向：**Vibe Coding** · **嵌入式软件**
-- 🛠️ 常用技术栈：`C` · `C++` · `Rust` · `Python` · `TypeScript`
+- 🛠️ 常用技术栈：`C` · `C++` · `Rust` · `Python` · `TypeScript` · `Verilog`
 - 🧭 专注于底层固件与现代开发体验的结合，折腾有趣的工具与项目
 - 📫 联系邮箱：[azusawaga72@gmail.com](mailto:azusawaga72@gmail.com)
 
@@ -39,10 +39,11 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c%2Ccpp%2Crust%2Cpython%2Cts%2Cjs%2Clinux%2Cgit&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=c%2Ccpp%2Crust%2Cpython%2Cts%2Cjs%2Clinux%2Cgit&theme=light" />
-    <img src="https://skillicons.dev/icons?i=c%2Ccpp%2Crust%2Cpython%2Cts%2Cjs%2Clinux%2Cgit&theme=dark" alt="Tech Stack" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c%2Ccpp%2Crust%2Cpython%2Cts%2Cjs%2Clinux%2Cgit%2Cverilog&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=c%2Ccpp%2Crust%2Cpython%2Cts%2Cjs%2Clinux%2Cgit%2Cverilog&theme=light" />
+    <img src="https://skillicons.dev/icons?i=c%2Ccpp%2Crust%2Cpython%2Cts%2Cjs%2Clinux%2Cgit%2Cverilog&theme=dark" alt="Tech Stack" />
   </picture>
+  <img src="https://raw.githubusercontent.com/kswag72/kswag72/main/assets/arm.svg" alt="Arm Cortex" height="48" />
 </div>
 
 ## 📊 GitHub Stats
