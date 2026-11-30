@@ -44,6 +44,7 @@
     <img src="https://skillicons.dev/icons?i=c%2Ccpp%2Crust%2Cpython%2Cts%2Cjs%2Clinux%2Cgit%2Cverilog&theme=dark" alt="Tech Stack" />
   </picture>
   <img src="https://raw.githubusercontent.com/kswag72/kswag72/main/assets/arm.svg" alt="Arm Cortex" height="48" />
+  <img src="https://raw.githubusercontent.com/kswag72/kswag72/main/assets/riscv.svg" alt="RISC-V" height="48" />
 </div>
 
 ## 📊 GitHub Stats
