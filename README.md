@@ -30,10 +30,10 @@
 
 ## 🐱 About Me
 
-- ⚡ 开发方向：**Vibe Coding** · **嵌入式软件**
-- 🛠️ 常用技术栈：`C` · `C++` · `Rust` · `Python` · `TypeScript` · `Verilog`
-- 🧭 专注于底层固件与现代开发体验的结合，折腾有趣的工具与项目
-- 📫 联系邮箱：[azusawaga72@gmail.com](mailto:azusawaga72@gmail.com)
+- ⚡ What I do: **Vibe Coding** · **Embedded Software**
+- 🛠️ Daily stack: `C` · `C++` · `Rust` · `Python` · `TypeScript` · `Verilog`
+- 🧭 Bridging low-level firmware with a modern developer experience
+- 📫 Reach me: [azusawaga72@gmail.com](mailto:azusawaga72@gmail.com)
 
 ## 🛠️ Tech Stack
 
